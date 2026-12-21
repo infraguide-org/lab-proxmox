@@ -1,0 +1,83 @@
+# Source: https://github.com/infraguide-org/lab-proxmox
+# Copyright (c) 2026 infraguide.org, MIT License
+---
+# merged with the env files of the dependencies (conf/meta.yaml) by get-config,
+# a value here replaces the one of a dependency
+##############################################################################
+server_conf:
+  ############################################################################
+  #  compute nodes
+  ############################################################################
+  compute01:
+    domain:      "os.lab.nfgd.net"
+    ram:         4096
+    cpu:         2
+    id:          64
+    networks:    [management, controlplane, dataplane, external, public, storage0]
+    netaddr:
+      external:
+      public:
+    disks:       ["16:ext4:/var/lib/docker"]
+    airgapped:   true
+  compute02:
+    domain:      "os.lab.nfgd.net"
+    ram:         4096
+    cpu:         2
+    id:          65
+    networks:    [management, controlplane, dataplane, external, public, storage0]
+    netaddr:
+      external:
+      public:
+    disks:       ["16:ext4:/var/lib/docker"]
+    airgapped:   true
+  compute03:
+    domain:      "os.lab.nfgd.net"
+    ram:         4096
+    cpu:         2
+    id:          66
+    networks:    [management, controlplane, dataplane, external, public, storage0]
+    netaddr:
+      external:
+      public:
+    disks:       ["16:ext4:/var/lib/docker"]
+    airgapped:   true
+  compute11:
+    domain:      "os.lab.nfgd.net"
+    ram:         4096
+    cpu:         2
+    id:          72
+    networks:    [management, controlplane, dataplane, external, public, storage0]
+    netaddr:
+      external:
+      public:
+    disks:       ["16:ext4:/var/lib/docker"]
+    airgapped:   true
+  compute12:
+    domain:      "os.lab.nfgd.net"
+    ram:         4096
+    cpu:         2
+    id:          73
+    networks:    [management, controlplane, dataplane, external, public, storage0]
+    netaddr:
+      external:
+      public:
+    disks:       ["16:ext4:/var/lib/docker"]
+    airgapped:   true
+  compute13:
+    domain:      "os.lab.nfgd.net"
+    ram:         4096
+    cpu:         2
+    id:          74
+    networks:    [management, controlplane, dataplane, external, public, storage0]
+    netaddr:
+      external:
+      public:
+    disks:       ["16:ext4:/var/lib/docker"]
+    airgapped:   true
+  ############################################################################
+  #  not needed here: hosts of the dependencies
+  ############################################################################
+  cephosd05:
+    enabled:     false
+  cephosd06:
+    enabled:     false
