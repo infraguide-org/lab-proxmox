@@ -6,10 +6,10 @@
 ##############################################################################
 server_conf:
   ############################################################################
-  #  compute nodes
+  #  node nodes
   ############################################################################
-  compute01:
-    domain:      "os.lab.nfgd.net"
+  node01:
+    domain:      "cp.lab.nfgd.net"
     ram:         4096
     cpu:         2
     id:          64
@@ -17,10 +17,10 @@ server_conf:
     netaddr:
       external:
       public:
-    disks:       ["16:ext4:/var/lib/docker"]
+    disks:       ["16"]
     airgapped:   true
-  compute02:
-    domain:      "os.lab.nfgd.net"
+  node02:
+    domain:      "cp.lab.nfgd.net"
     ram:         4096
     cpu:         2
     id:          65
@@ -28,10 +28,10 @@ server_conf:
     netaddr:
       external:
       public:
-    disks:       ["16:ext4:/var/lib/docker"]
+    disks:       ["16"]
     airgapped:   true
-  compute03:
-    domain:      "os.lab.nfgd.net"
+  node03:
+    domain:      "cp.lab.nfgd.net"
     ram:         4096
     cpu:         2
     id:          66
@@ -39,10 +39,10 @@ server_conf:
     netaddr:
       external:
       public:
-    disks:       ["16:ext4:/var/lib/docker"]
+    disks:       ["16"]
     airgapped:   true
-  compute11:
-    domain:      "os.lab.nfgd.net"
+  node11:
+    domain:      "cp.lab.nfgd.net"
     ram:         4096
     cpu:         2
     id:          72
@@ -50,10 +50,10 @@ server_conf:
     netaddr:
       external:
       public:
-    disks:       ["16:ext4:/var/lib/docker"]
+    disks:       ["16"]
     airgapped:   true
-  compute12:
-    domain:      "os.lab.nfgd.net"
+  node12:
+    domain:      "cp.lab.nfgd.net"
     ram:         4096
     cpu:         2
     id:          73
@@ -61,10 +61,10 @@ server_conf:
     netaddr:
       external:
       public:
-    disks:       ["16:ext4:/var/lib/docker"]
+    disks:       ["16"]
     airgapped:   true
-  compute13:
-    domain:      "os.lab.nfgd.net"
+  node13:
+    domain:      "cp.lab.nfgd.net"
     ram:         4096
     cpu:         2
     id:          74
@@ -72,7 +72,7 @@ server_conf:
     netaddr:
       external:
       public:
-    disks:       ["16:ext4:/var/lib/docker"]
+    disks:       ["16"]
     airgapped:   true
   ############################################################################
   #  not needed here: hosts of the dependencies
@@ -80,4 +80,16 @@ server_conf:
   cephosd05:
     enabled:     false
   cephosd06:
+    enabled:     false
+  cephosd11:
+    enabled:     false
+  cephosd12:
+    enabled:     false
+  cephosd13:
+    enabled:     false
+  cephosd14:
+    enabled:     false
+  cephosd15:
+    enabled:     false
+  cephosd16:
     enabled:     false

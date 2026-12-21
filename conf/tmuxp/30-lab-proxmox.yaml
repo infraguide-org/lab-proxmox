@@ -8,26 +8,12 @@ windows:
     shell_command_before:
       - cd ~/
     panes:
-      - ssh -t compute01.mgmt.lab.nfgd.net sudo su -
-      - ssh -t compute02.mgmt.lab.nfgd.net sudo su -
-      - ssh -t compute03.mgmt.lab.nfgd.net sudo su -
-      - ssh -t compute11.mgmt.lab.nfgd.net sudo su -
-      - ssh -t compute12.mgmt.lab.nfgd.net sudo su -
-      - ssh -t compute13.mgmt.lab.nfgd.net sudo su -
+      - ssh -t node01.mgmt.lab.nfgd.net sudo su -
+      - ssh -t node02.mgmt.lab.nfgd.net sudo su -
+      - ssh -t node03.mgmt.lab.nfgd.net sudo su -
+      - ssh -t node11.mgmt.lab.nfgd.net sudo su -
+      - ssh -t node12.mgmt.lab.nfgd.net sudo su -
+      - ssh -t node13.mgmt.lab.nfgd.net sudo su -
       - ''
       - ''
       - ''
-  - window_name: ceph
-    layout: tiled
-    shell_command_before:
-      - cd ~/
-    panes:
-      - ssh -t cephmon01.strg.lab.nfgd.net sudo su -
-      - ssh -t cephmon02.strg.lab.nfgd.net sudo su -
-      - ssh -t cephmon03.strg.lab.nfgd.net sudo su -
-      - ssh -t cephosd01.strg.lab.nfgd.net sudo su -
-      - ssh -t cephosd02.strg.lab.nfgd.net sudo su -
-      - ssh -t cephosd03.strg.lab.nfgd.net sudo su -
-      - sudo su -
-      - sudo su -
-      - cd  ~/ceph
